@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Tech School Courses - Web Development, Mobile Apps, Data Science, AI and more">
+    <title>Tech School - Courses</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <div class="logo-icon">
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2">
+                        <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
+                        <path d="M6 12v5c3 3 9 3 12 0v-5"/>
+                    </svg>
+                </div>
+                <div class="logo-text">
+                    <h1>Tech School</h1>
+                    <p>Future Starts Here</p>
+                </div>
+            </a>
+            <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+            <div class="nav-menu" id="navMenu">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="courses.html" class="active">Courses</a>
+                <a href="alumni.html">Alumni</a>
+                <a href="contact.html">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content slide-in-up">
+            <h1>Our <span class="highlight">Courses</span></h1>
+            <p class="hero-subtitle">Choose from our wide range of technology courses designed to make you job-ready</p>
+            <p>All courses include practical projects, expert instruction, and career support</p>
+        </div>
+    </section>
+    <br><br><br>
+
+    <!-- Course Benefits -->
+    <section class="bg-green">
+        <div class="container">
+            <div class="grid" style="grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 1.5rem; text-align: center;">
+                <div class="scale-in">
+                    <div style="font-size: 2rem; margin-bottom: 0.5rem;"><i class="fa-solid fa-check" aria-hidden="true"></i></div>
+                    <p style="margin: 0;">Hands-on practical projects</p>
+                </div>
+                <div class="scale-in" style="animation-delay: 0.1s">
+                    <div style="font-size: 2rem; margin-bottom: 0.5rem;"><i class="fa-solid fa-check" aria-hidden="true"></i></div>
+                    <p style="margin: 0;">Industry-recognized certification</p>
+                </div>
+                <div class="scale-in" style="animation-delay: 0.2s">
+                    <div style="font-size: 2rem; margin-bottom: 0.5rem;"><i class="fa-solid fa-check" aria-hidden="true"></i></div>
+                    <p style="margin: 0;">Lifetime access to materials</p>
+                </div>
+                <div class="scale-in" style="animation-delay: 0.3s">
+                    <div style="font-size: 2rem; margin-bottom: 0.5rem;"><i class="fa-solid fa-check" aria-hidden="true"></i></div>
+                    <p style="margin: 0;">Job placement assistance</p>
+                </div>
+                <div class="scale-in" style="animation-delay: 0.4s">
+                    <div style="font-size: 2rem; margin-bottom: 0.5rem;"><i class="fa-solid fa-check" aria-hidden="true"></i></div>
+                    <p style="margin: 0;">24/7 community support</p>
+                </div>
+                <div class="scale-in" style="animation-delay: 0.5s">
+                    <div style="font-size: 2rem; margin-bottom: 0.5rem;"><i class="fa-solid fa-check" aria-hidden="true"></i></div>
+                    <p style="margin: 0;">Regular curriculum updates</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Courses Grid -->
+    <section class="bg-gray">
+        <div class="container">
+            <div class="grid grid-3">
+                <!-- Web Development -->
+                <div class="course-card scale-in">
+                    <div class="course-header">
+                        <div class="card-icon float" style="color: var(--light-green);">💻</div>
+                        <h3>Web Development</h3>
+                        <p style="color: var(--light-green); margin: 0;">Beginner to Advanced</p>
+                    </div>
+                    <div class="course-body">
+                        <p>Learn HTML, CSS, JavaScript, React, Node.js, and build full-stack web applications from scratch.</p>
+                        <div class="course-meta">
+                            <span>⏱️ 6 Months</span>
+                            <span><i class="fa-solid fa-users" aria-hidden="true" style="margin-right:0.4rem"></i>500+ Students</span>
+                        </div>
+                        <h4 style="color: var(--navy-blue); margin: 1rem 0 0.5rem;">What You'll Learn:</h4>
+                        <div class="topics">
+                            <span class="topic-tag">HTML5 & CSS3</span>
+                            <span class="topic-tag">JavaScript ES6+</span>
+                            <span class="topic-tag">React & Redux</span>
+                            <span class="topic-tag">Node.js & Express</span>
+                            <span class="topic-tag">MongoDB</span>
+                            <span class="topic-tag">REST APIs</span>
+                        </div>
+                        <div class="course-footer">
+                            <div class="price">$499</div>
+                            <a href="registration.html" class="btn btn-primary btn-enroll">Enroll Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Mobile App Development -->
+                <div class="course-card scale-in" style="animation-delay: 0.1s">
+                    <div class="course-header">
+                        <div class="card-icon float" style="color: var(--light-green); animation-delay: 0.5s" aria-hidden="true"><i class="fa-solid fa-mobile-screen-button"></i></div>
+                        <h3>Mobile App Development</h3>
+                        <p style="color: var(--light-green); margin: 0;">Intermediate</p>
+                    </div>
+                    <div class="course-body">
+                        <p>Master iOS and Android development using React Native and Flutter. Build cross-platform mobile applications.</p>
+                        <div class="course-meta">
+                            <span>⏱️ 5 Months</span>
+                            <span><i class="fa-solid fa-users" aria-hidden="true" style="margin-right:0.4rem"></i>350+ Students</span>
+                        </div>
+                        <h4 style="color: var(--navy-blue); margin: 1rem 0 0.5rem;">What You'll Learn:</h4>
+                        <div class="topics">
+                            <span class="topic-tag">React Native</span>
+                            <span class="topic-tag">Flutter & Dart</span>
+                            <span class="topic-tag">Mobile UI/UX</span>
+                            <span class="topic-tag">Firebase</span>
+                            <span class="topic-tag">App Store Deployment</span>
+                            <span class="topic-tag">Push Notifications</span>
+                        </div>
+                        <div class="course-footer">
+                            <div class="price">$549</div>
+                            <a href="registration.html" class="btn btn-primary btn-enroll">Enroll Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Data Science -->
+                <div class="course-card scale-in" style="animation-delay: 0.2s">
+                    <div class="course-header">
+                        <div class="card-icon float" style="color: var(--light-green); animation-delay: 1s" aria-hidden="true"><i class="fa-solid fa-chart-simple"></i></div>
+                        <h3>Data Science & Analytics</h3>
+                        <p style="color: var(--light-green); margin: 0;">Intermediate to Advanced</p>
+                    </div>
+                    <div class="course-body">
+                        <p>Learn Python, machine learning, data visualization, and statistical analysis to become a data scientist.</p>
+                        <div class="course-meta">
+                            <span>⏱️ 8 Months</span>
+                            <span><i class="fa-solid fa-users" aria-hidden="true" style="margin-right:0.4rem"></i>400+ Students</span>
+                        </div>
+                        <h4 style="color: var(--navy-blue); margin: 1rem 0 0.5rem;">What You'll Learn:</h4>
+                        <div class="topics">
+                            <span class="topic-tag">Python Programming</span>
+                            <span class="topic-tag">Pandas & NumPy</span>
+                            <span class="topic-tag">Machine Learning</span>
+                            <span class="topic-tag">Data Visualization</span>
+                            <span class="topic-tag">SQL</span>
+                            <span class="topic-tag">Big Data Tools</span>
+                        </div>
+                        <div class="course-footer">
+                            <div class="price">$699</div>
+                            <a href="registration.html" class="btn btn-primary btn-enroll">Enroll Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- AI -->
+                <div class="course-card scale-in" style="animation-delay: 0.3s">
+                    <div class="course-header">
+                        <div class="card-icon float" style="color: var(--light-green); animation-delay: 1.5s" aria-hidden="true"><i class="fa-solid fa-robot"></i></div>
+                        <h3>Artificial Intelligence</h3>
+                        <p style="color: var(--light-green); margin: 0;">Advanced</p>
+                    </div>
+                    <div class="course-body">
+                        <p>Deep dive into AI, neural networks, deep learning, and natural language processing.</p>
+                        <div class="course-meta">
+                            <span>⏱️ 10 Months</span>
+                            <span><i class="fa-solid fa-users" aria-hidden="true" style="margin-right:0.4rem"></i>250+ Students</span>
+                        </div>
+                        <h4 style="color: var(--navy-blue); margin: 1rem 0 0.5rem;">What You'll Learn:</h4>
+                        <div class="topics">
+                            <span class="topic-tag">Neural Networks</span>
+                            <span class="topic-tag">Deep Learning</span>
+                            <span class="topic-tag">TensorFlow</span>
+                            <span class="topic-tag">NLP</span>
+                            <span class="topic-tag">Computer Vision</span>
+                            <span class="topic-tag">AI Ethics</span>
+                        </div>
+                        <div class="course-footer">
+                            <div class="price">$799</div>
+                            <a href="registration.html" class="btn btn-primary btn-enroll">Enroll Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Cloud Computing -->
+                <div class="course-card scale-in" style="animation-delay: 0.4s">
+                    <div class="course-header">
+                        <div class="card-icon float" style="color: var(--light-green); animation-delay: 2s" aria-hidden="true"><i class="fa-solid fa-cloud"></i></div>
+                        <h3>Cloud Computing</h3>
+                        <p style="color: var(--light-green); margin: 0;">Intermediate</p>
+                    </div>
+                    <div class="course-body">
+                        <p>Master AWS, Azure, and Google Cloud Platform. Learn cloud architecture and deployment.</p>
+                        <div class="course-meta">
+                            <span>⏱️ 4 Months</span>
+                            <span><i class="fa-solid fa-users" aria-hidden="true" style="margin-right:0.4rem"></i>300+ Students</span>
+                        </div>
+                        <h4 style="color: var(--navy-blue); margin: 1rem 0 0.5rem;">What You'll Learn:</h4>
+                        <div class="topics">
+                            <span class="topic-tag">AWS Services</span>
+                            <span class="topic-tag">Azure Cloud</span>
+                            <span class="topic-tag">Google Cloud</span>
+                            <span class="topic-tag">Docker & Kubernetes</span>
+                            <span class="topic-tag">Cloud Security</span>
+                            <span class="topic-tag">DevOps</span>
+                        </div>
+                        <div class="course-footer">
+                            <div class="price">$599</div>
+                            <a href="registration.html" class="btn btn-primary btn-enroll">Enroll Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Cybersecurity -->
+                <div class="course-card scale-in" style="animation-delay: 0.5s">
+                    <div class="course-header">
+                        <div class="card-icon float" style="color: var(--light-green); animation-delay: 2.5s" aria-hidden="true"><i class="fa-solid fa-lock"></i></div>
+                        <h3>Cybersecurity</h3>
+                        <p style="color: var(--light-green); margin: 0;">Intermediate to Advanced</p>
+                    </div>
+                    <div class="course-body">
+                        <p>Learn ethical hacking, network security, cryptography, and how to protect systems from cyber threats.</p>
+                        <div class="course-meta">
+                            <span>⏱️ 7 Months</span>
+                            <span><i class="fa-solid fa-users" aria-hidden="true" style="margin-right:0.4rem"></i>200+ Students</span>
+                        </div>
+                        <h4 style="color: var(--navy-blue); margin: 1rem 0 0.5rem;">What You'll Learn:</h4>
+                        <div class="topics">
+                            <span class="topic-tag">Network Security</span>
+                            <span class="topic-tag">Ethical Hacking</span>
+                            <span class="topic-tag">Cryptography</span>
+                            <span class="topic-tag">Security Tools</span>
+                            <span class="topic-tag">Incident Response</span>
+                            <span class="topic-tag">Compliance</span>
+                        </div>
+                        <div class="course-footer">
+                            <div class="price">$649</div>
+                            <a href="registration.html" class="btn btn-primary btn-enroll">Enroll Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- UI/UX Design -->
+                <div class="course-card scale-in" style="animation-delay: 0.6s">
+                    <div class="course-header">
+                        <div class="card-icon float" style="color: var(--light-green); animation-delay: 3s" aria-hidden="true"><i class="fa-solid fa-palette"></i></div>
+                        <h3>UI/UX Design</h3>
+                        <p style="color: var(--light-green); margin: 0;">Beginner to Intermediate</p>
+                    </div>
+                    <div class="course-body">
+                        <p>Master user interface and user experience design. Learn Figma, Adobe XD, and design principles.</p>
+                        <div class="course-meta">
+                            <span>⏱️ 5 Months</span>
+                            <span><i class="fa-solid fa-users" aria-hidden="true" style="margin-right:0.4rem"></i>450+ Students</span>
+                        </div>
+                        <h4 style="color: var(--navy-blue); margin: 1rem 0 0.5rem;">What You'll Learn:</h4>
+                        <div class="topics">
+                            <span class="topic-tag">Design Principles</span>
+                            <span class="topic-tag">Figma</span>
+                            <span class="topic-tag">Adobe XD</span>
+                            <span class="topic-tag">Wireframing</span>
+                            <span class="topic-tag">Prototyping</span>
+                            <span class="topic-tag">User Research</span>
+                        </div>
+                        <div class="course-footer">
+                            <div class="price">$449</div>
+                            <a href="registration.html" class="btn btn-primary btn-enroll">Enroll Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- DevOps -->
+                <div class="course-card scale-in" style="animation-delay: 0.7s">
+                    <div class="course-header">
+                        <div class="card-icon float" style="color: var(--light-green); animation-delay: 3.5s" aria-hidden="true"><i class="fa-solid fa-gears"></i></div>
+                        <h3>DevOps Engineering</h3>
+                        <p style="color: var(--light-green); margin: 0;">Advanced</p>
+                    </div>
+                    <div class="course-body">
+                        <p>Learn CI/CD, automation, containerization, and modern DevOps practices.</p>
+                        <div class="course-meta">
+                            <span>⏱️ 6 Months</span>
+                            <span><i class="fa-solid fa-users" aria-hidden="true" style="margin-right:0.4rem"></i>280+ Students</span>
+                        </div>
+                        <h4 style="color: var(--navy-blue); margin: 1rem 0 0.5rem;">What You'll Learn:</h4>
+                        <div class="topics">
+                            <span class="topic-tag">Git & GitHub</span>
+                            <span class="topic-tag">Jenkins</span>
+                            <span class="topic-tag">Docker</span>
+                            <span class="topic-tag">Kubernetes</span>
+                            <span class="topic-tag">Terraform</span>
+                            <span class="topic-tag">Monitoring Tools</span>
+                        </div>
+                        <div class="course-footer">
+                            <div class="price">$599</div>
+                            <a href="registration.html" class="btn btn-primary btn-enroll">Enroll Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Database Administration -->
+                <div class="course-card scale-in" style="animation-delay: 0.8s">
+                    <div class="course-header">
+                        <div class="card-icon float" style="color: var(--light-green); animation-delay: 4s" aria-hidden="true"><i class="fa-solid fa-floppy-disk"></i></div>
+                        <h3>Database Administration</h3>
+                        <p style="color: var(--light-green); margin: 0;">Intermediate</p>
+                    </div>
+                    <div class="course-body">
+                        <p>Master SQL and NoSQL databases, optimization, backup, and database security.</p>
+                        <div class="course-meta">
+                            <span>⏱️ 4 Months</span>
+                            <span><i class="fa-solid fa-users" aria-hidden="true" style="margin-right:0.4rem"></i>180+ Students</span>
+                        </div>
+                        <h4 style="color: var(--navy-blue); margin: 1rem 0 0.5rem;">What You'll Learn:</h4>
+                        <div class="topics">
+                            <span class="topic-tag">MySQL</span>
+                            <span class="topic-tag">PostgreSQL</span>
+                            <span class="topic-tag">MongoDB</span>
+                            <span class="topic-tag">Redis</span>
+                            <span class="topic-tag">Database Design</span>
+                            <span class="topic-tag">Performance Tuning</span>
+                        </div>
+                        <div class="course-footer">
+                            <div class="price">$449</div>
+                            <a href="registration.html" class="btn btn-primary btn-enroll">Enroll Now</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Course Features -->
+    <section>
+        <div class="container">
+            <div class="section-title fade-in">
+                <h2>What's Included in Every Course</h2>
+                <p>Get the complete learning experience with all our courses</p>
+            </div>
+            <div class="grid grid-4">
+                <div class="card slide-in-up" style="text-align: center;">
+                    <div class="card-icon">💻</div>
+                    <h3>Practical Projects</h3>
+                    <p>Build real-world projects to add to your portfolio</p>
+                </div>
+                <div class="card slide-in-up" style="text-align: center; animation-delay: 0.1s">
+                    <div class="card-icon">👨‍🏫</div>
+                    <h3>Expert Mentors</h3>
+                    <p>Learn from industry professionals with years of experience</p>
+                </div>
+                <div class="card slide-in-up" style="text-align: center; animation-delay: 0.2s">
+                    <div class="card-icon">🏆</div>
+                    <h3>Certification</h3>
+                    <p>Receive industry-recognized certificates upon completion</p>
+                </div>
+                <div class="card slide-in-up" style="text-align: center; animation-delay: 0.3s">
+                    <div class="card-icon" aria-hidden="true"><i class="fa-solid fa-clock"></i></div>
+                    <h3>Flexible Schedule</h3>
+                    <p>Learn at your own pace with lifetime access</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="bg-navy">
+        <div class="container fade-in" style="text-align: center; max-width: 900px; margin: 0 auto;">
+            <h2 style="font-size: 2.5rem; margin-bottom: 1.5rem;">Can't Decide Which Course to Take?</h2>
+            <p style="font-size: 1.2rem; margin-bottom: 2rem; color: #ddd;">
+                Contact our education counselors who will help you choose the perfect course 
+                based on your goals and background.
+            </p>
+            <div class="btn-group">
+                <a href="reg" class="btn btn-primary">Get Free Counseling</a>
+                <a href="#" class="btn btn-secondary">Download Course Catalog</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section slide-in-left">
+                <h3>Tech School</h3>
+                <p>Small team. Big outcomes. We teach practical skills you can use on day one.</p>
+                <div class="founder-note">
+                    <div class="founder-avatar"><img src="https://i.pravatar.cc/48?img=7" alt="Founder"></div>
+                    <div>
+                        <div class="signature">Ahmed Hassan</div>
+                        <div style="font-size:0.85rem; color:#ddd;">Founder & Lead Instructor</div>
+                    </div>
+                </div>
+                <div class="social-links">
+                    <a href="https://www.facebook.com/share/19v68mdhBm/" class="social-icon" aria-label="Facebook" title="Facebook" target="_blank" rel="noopener noreferrer">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><path d="M22 12.07C22 6.48 17.52 2 12 2S2 6.48 2 12.07C2 17.09 5.66 21.26 10.44 22v-7.03H7.9V12h2.54V9.79c0-2.5 1.49-3.89 3.77-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.78l-.44 2.97h-2.34V22C18.34 21.26 22 17.09 22 12.07z"/></svg>
+                    </a>
+                    <a href="https://x.com/MaankaC89552976?t=iRgvEM3cU86I0TQWIsFttw&s=09" class="social-icon" aria-label="X (Twitter)" title="X" target="_blank" rel="noopener noreferrer">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><path d="M23 3a10.9 10.9 0 01-3.14 1.53A4.48 4.48 0 0012 8v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"/></svg>
+                    </a>
+                    <a href="https://www.instagram.com/l4fole?igsh=MXBld3B3a3UzNTljaw==" class="social-icon" aria-label="Instagram" title="Instagram" target="_blank" rel="noopener noreferrer">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><path d="M7 2h10a5 5 0 015 5v10a5 5 0 01-5 5H7a5 5 0 01-5-5V7a5 5 0 015-5zm5 6.5A4.5 4.5 0 1112 17 4.5 4.5 0 0112 8.5zM18.5 6.5a1 1 0 11-1-1 1 1 0 011 1z"/></svg>
+                    </a>
+                    <a href="https://www.linkedin.com/in/mohamett-ali-hashi-48b912385?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" class="social-icon" aria-label="LinkedIn" title="LinkedIn" target="_blank" rel="noopener noreferrer">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><path d="M16 8a6 6 0 016 6v6h-4v-6a2 2 0 00-4 0v6h-4v-12h4v2a4 4 0 014-2zM2 9h4v12H2zM4 3a2 2 0 11-0 4 2 2 0 010-4z"/></svg>
+                    </a>
+                </div>
+            </div>
+            <div class="footer-section slide-in-up">
+                <h3>Quick Links</h3>
+                <a href="about.html">About Us</a><br>
+                <a href="courses.html">Our Courses</a><br>
+                <a href="alumni.html">Alumni Network</a><br>
+                <a href="contact.html">Contact Us</a><br>
+                <a href="#">Privacy Policy</a>
+            </div>
+            <div class="footer-section slide-in-right">
+                <h3>Contact Information</h3>
+                <p><i class="fa-solid fa-phone" aria-hidden="true" style="margin-right:0.4rem"></i><a href="tel:252619842620">252619842620</a></p>
+                <p><i class="fa-solid fa-envelope" aria-hidden="true" style="margin-right:0.4rem"></i><a href="mailto:maxamedcalixashi02@gmail.com">maxamedcalixashi02@gmail.com</a></p>
+                <p><i class="fa-solid fa-location-dot" aria-hidden="true" style="margin-right:0.4rem"></i>Tech School Campus<br>Mogadishu, Somalia</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Tech School. Built & maintained by a small team — handcrafted with care.</p>
+        </div>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            const navMenu = document.getElementById('navMenu');
+            navMenu.classList.toggle('active');
+        }
+    </script>
+</body>
+</html>
